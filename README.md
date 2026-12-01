@@ -2,7 +2,7 @@
 
 ## About project
 
-Homemaster Relocations ([homemasterrelocations.co.uk](https://www.homemasterrelocations.co.uk/)) is the digital home of **Homemaster Relocations**—a Shrewsbury-based removals, packing, and storage company with almost **60 years** of experience. The site positions the brand as *“the most highly rated removals company in Shropshire”*: a trusted local partner for households and businesses moving across Shrewsbury, Telford, Oswestry, Bridgnorth, Shifnal, Ludlow and the wider UK.
+Homemaster Relocations is the digital home of **Homemaster Relocations**—a Shrewsbury-based removals, packing, and storage company with almost **60 years** of experience. The site positions the brand as *“the most highly rated removals company in Shropshire”*: a trusted local partner for households and businesses moving across Shrewsbury, Telford, Oswestry, Bridgnorth, Shifnal, Ludlow and the wider UK.
 
 The live experience is built to do more than describe the company. Visitors can explore **home and commercial removals**, **packing**, and **secure storage**, browse **local coverage** across Shropshire, read **customer success stories**, check **FAQs**, and request a **bespoke quote** with move details. Smooth scrolling, sticky navigation, service carousels, animated stats, and a fully custom WordPress admin keep a busy local services brand feeling modern, trustworthy, and easy to update.
 
